@@ -1,0 +1,95 @@
+{
+"frames": {
+	"air.png": {
+		"frame": {"x":680, "y":384, "w":305, "h":496},
+		"spriteSourceSize": {"x":0,"y":0,"w":305,"h":496},
+		"sourceSize": {"w":305,"h":496}
+	},
+	"bayangan.png": {
+		"frame": {"x":677, "y":0, "w":320, "h":383},
+		"spriteSourceSize": {"x":20,"y":14,"w":365,"h":415},
+		"sourceSize": {"w":365,"h":415}
+	},
+	"bedak.png": {
+		"frame": {"x":986, "y":590, "w":171, "h":188},
+		"spriteSourceSize": {"x":0,"y":0,"w":171,"h":188},
+		"sourceSize": {"w":171,"h":188}
+	},
+	"busa_sabun.png": {
+		"frame": {"x":357, "y":692, "w":322, "h":585},
+		"spriteSourceSize": {"x":0,"y":0,"w":322,"h":585},
+		"sourceSize": {"w":322,"h":585}
+	},
+	"handuk.png": {
+		"frame": {"x":998, "y":0, "w":176, "h":329},
+		"spriteSourceSize": {"x":0,"y":0,"w":176,"h":329},
+		"sourceSize": {"w":176,"h":329}
+	},
+	"krim.png": {
+		"frame": {"x":1158, "y":590, "w":144, "h":213},
+		"spriteSourceSize": {"x":0,"y":0,"w":144,"h":213},
+		"sourceSize": {"w":144,"h":213}
+	},
+	"lap_basah1.png": {
+		"frame": {"x":680, "y":1039, "w":200, "h":261},
+		"spriteSourceSize": {"x":0,"y":0,"w":200,"h":261},
+		"sourceSize": {"w":200,"h":261}
+	},
+	"lap_basah2.png": {
+		"frame": {"x":680, "y":1039, "w":200, "h":261},
+		"spriteSourceSize": {"x":0,"y":0,"w":200,"h":261},
+		"sourceSize": {"w":200,"h":261}
+	},
+	"mainan.png": {
+		"frame": {"x":0, "y":1010, "w":308, "h":224},
+		"spriteSourceSize": {"x":0,"y":0,"w":308,"h":224},
+		"sourceSize": {"w":308,"h":224}
+	},
+	"minyak.png": {
+		"frame": {"x":881, "y":1039, "w":77, "h":226},
+		"spriteSourceSize": {"x":0,"y":0,"w":77,"h":226},
+		"sourceSize": {"w":77,"h":226}
+	},
+	"panah_lingkar.png": {
+		"frame": {"x":986, "y":384, "w":193, "h":205},
+		"spriteSourceSize": {"x":0,"y":0,"w":193,"h":205},
+		"sourceSize": {"w":193,"h":205}
+	},
+	"sabun.png": {
+		"frame": {"x":514, "y":346, "w":161, "h":163},
+		"spriteSourceSize": {"x":0,"y":0,"w":161,"h":163},
+		"sourceSize": {"w":161,"h":163}
+	},
+	"selimut.png": {
+		"frame": {"x":680, "y":881, "w":295, "h":157},
+		"spriteSourceSize": {"x":0,"y":0,"w":295,"h":157},
+		"sourceSize": {"w":295,"h":157}
+	},
+	"selimut1.png": {
+		"frame": {"x":0, "y":0, "w":676, "h":345},
+		"spriteSourceSize": {"x":0,"y":0,"w":676,"h":345},
+		"sourceSize": {"w":676,"h":345}
+	},
+	"selimut2.png": {
+		"frame": {"x":0, "y":346, "w":513, "h":345},
+		"spriteSourceSize": {"x":0,"y":0,"w":513,"h":345},
+		"sourceSize": {"w":513,"h":345}
+	},
+	"selimut_kanan.png": {
+		"frame": {"x":0, "y":692, "w":356, "h":317},
+		"spriteSourceSize": {"x":0,"y":0,"w":356,"h":317},
+		"sourceSize": {"w":356,"h":317}
+	},
+	"selimut_kiri.png": {
+		"frame": {"x":976, "y":881, "w":221, "h":304},
+		"spriteSourceSize": {"x":0,"y":0,"w":221,"h":304},
+		"sourceSize": {"w":221,"h":304}
+	}
+
+},
+"meta": {
+	"image": "game_step.png",
+	"size": {"w": 1303, "h": 1301},
+	"scale": "1"
+}
+}

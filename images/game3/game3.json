@@ -1,0 +1,130 @@
+{
+"frames": {
+	"apel_bagus.png": {
+		"frame": {"x":785, "y":300, "w":103, "h":120},
+		"spriteSourceSize": {"x":0,"y":0,"w":103,"h":120},
+		"sourceSize": {"w":103,"h":120}
+	},
+	"apel_jelek.png": {
+		"frame": {"x":756, "y":703, "w":105, "h":120},
+		"spriteSourceSize": {"x":0,"y":0,"w":105,"h":120},
+		"sourceSize": {"w":105,"h":120}
+	},
+	"centang.png": {
+		"frame": {"x":756, "y":634, "w":111, "h":68},
+		"spriteSourceSize": {"x":0,"y":0,"w":111,"h":68},
+		"sourceSize": {"w":111,"h":68}
+	},
+	"hint.png": {
+		"frame": {"x":0, "y":0, "w":584, "h":218},
+		"spriteSourceSize": {"x":0,"y":0,"w":588,"h":218},
+		"sourceSize": {"w":588,"h":218}
+	},
+	"kali1.png": {
+		"frame": {"x":544, "y":834, "w":44, "h":32},
+		"spriteSourceSize": {"x":0,"y":0,"w":44,"h":32},
+		"sourceSize": {"w":44,"h":32}
+	},
+	"kali2.png": {
+		"frame": {"x":544, "y":801, "w":49, "h":32},
+		"spriteSourceSize": {"x":0,"y":0,"w":49,"h":32},
+		"sourceSize": {"w":49,"h":32}
+	},
+	"keranjang1.png": {
+		"frame": {"x":0, "y":360, "w":336, "h":206},
+		"spriteSourceSize": {"x":0,"y":0,"w":336,"h":206},
+		"sourceSize": {"w":336,"h":206}
+	},
+	"keranjang2.png": {
+		"frame": {"x":0, "y":219, "w":336, "h":140},
+		"spriteSourceSize": {"x":0,"y":0,"w":336,"h":140},
+		"sourceSize": {"w":336,"h":140}
+	},
+	"kubis_bagus.png": {
+		"frame": {"x":756, "y":536, "w":117, "h":97},
+		"spriteSourceSize": {"x":0,"y":0,"w":117,"h":97},
+		"sourceSize": {"w":117,"h":97}
+	},
+	"kubis_jelek.png": {
+		"frame": {"x":727, "y":0, "w":122, "h":97},
+		"spriteSourceSize": {"x":0,"y":0,"w":122,"h":97},
+		"sourceSize": {"w":122,"h":97}
+	},
+	"lobak.png": {
+		"frame": {"x":337, "y":364, "w":306, "h":200},
+		"spriteSourceSize": {"x":0,"y":0,"w":306,"h":200},
+		"sourceSize": {"w":306,"h":200}
+	},
+	"panel_apel.png": {
+		"frame": {"x":644, "y":150, "w":141, "h":149},
+		"spriteSourceSize": {"x":0,"y":0,"w":141,"h":149},
+		"sourceSize": {"w":141,"h":149}
+	},
+	"panel_kubis.png": {
+		"frame": {"x":585, "y":0, "w":141, "h":149},
+		"spriteSourceSize": {"x":0,"y":0,"w":141,"h":149},
+		"sourceSize": {"w":141,"h":149}
+	},
+	"panel_terong.png": {
+		"frame": {"x":614, "y":715, "w":141, "h":149},
+		"spriteSourceSize": {"x":0,"y":0,"w":141,"h":149},
+		"sourceSize": {"w":141,"h":149}
+	},
+	"panel_wortel.png": {
+		"frame": {"x":614, "y":565, "w":141, "h":149},
+		"spriteSourceSize": {"x":0,"y":0,"w":141,"h":149},
+		"sourceSize": {"w":141,"h":149}
+	},
+	"rak1.png": {
+		"frame": {"x":0, "y":627, "w":306, "h":178},
+		"spriteSourceSize": {"x":0,"y":0,"w":306,"h":178},
+		"sourceSize": {"w":306,"h":178}
+	},
+	"rak2.png": {
+		"frame": {"x":337, "y":219, "w":306, "h":144},
+		"spriteSourceSize": {"x":0,"y":0,"w":306,"h":144},
+		"sourceSize": {"w":306,"h":144}
+	},
+	"stoberi.png": {
+		"frame": {"x":307, "y":567, "w":306, "h":233},
+		"spriteSourceSize": {"x":0,"y":0,"w":306,"h":233},
+		"sourceSize": {"w":306,"h":233}
+	},
+	"terong_bagus.png": {
+		"frame": {"x":644, "y":418, "w":134, "h":117},
+		"spriteSourceSize": {"x":0,"y":0,"w":134,"h":117},
+		"sourceSize": {"w":134,"h":117}
+	},
+	"terong_jelek.png": {
+		"frame": {"x":644, "y":300, "w":140, "h":117},
+		"spriteSourceSize": {"x":0,"y":0,"w":140,"h":117},
+		"sourceSize": {"w":140,"h":117}
+	},
+	"tutor.png": {
+		"frame": {"x":786, "y":98, "w":99, "h":137},
+		"spriteSourceSize": {"x":0,"y":0,"w":99,"h":137},
+		"sourceSize": {"w":99,"h":137}
+	},
+	"tutup_rak1.png": {
+		"frame": {"x":0, "y":806, "w":306, "h":73},
+		"spriteSourceSize": {"x":0,"y":0,"w":306,"h":73},
+		"sourceSize": {"w":306,"h":73}
+	},
+	"tutup_rak2.png": {
+		"frame": {"x":0, "y":567, "w":306, "h":59},
+		"spriteSourceSize": {"x":0,"y":0,"w":306,"h":59},
+		"sourceSize": {"w":306,"h":59}
+	},
+	"wortel.png": {
+		"frame": {"x":307, "y":801, "w":236, "h":78},
+		"spriteSourceSize": {"x":0,"y":0,"w":236,"h":78},
+		"sourceSize": {"w":236,"h":78}
+	}
+
+},
+"meta": {
+	"image": "game3.png",
+	"size": {"w": 889, "h": 880},
+	"scale": "1"
+}
+}

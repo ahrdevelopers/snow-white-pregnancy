@@ -1,0 +1,190 @@
+{
+"frames": {
+	"badan1.png": {
+		"frame": {"x":426, "y":572, "w":257, "h":278},
+		"spriteSourceSize": {"x":0,"y":0,"w":257,"h":278},
+		"sourceSize": {"w":257,"h":278}
+	},
+	"badan2.png": {
+		"frame": {"x":429, "y":0, "w":257, "h":278},
+		"spriteSourceSize": {"x":0,"y":0,"w":257,"h":278},
+		"sourceSize": {"w":257,"h":278}
+	},
+	"badan3.png": {
+		"frame": {"x":426, "y":851, "w":257, "h":278},
+		"spriteSourceSize": {"x":0,"y":0,"w":257,"h":278},
+		"sourceSize": {"w":257,"h":278}
+	},
+	"bayangan.png": {
+		"frame": {"x":285, "y":1151, "w":284, "h":133},
+		"spriteSourceSize": {"x":4,"y":7,"w":291,"h":146},
+		"sourceSize": {"w":291,"h":146}
+	},
+	"bayangan_badan.png": {
+		"frame": {"x":0, "y":1219, "w":218, "h":78},
+		"spriteSourceSize": {"x":4,"y":4,"w":225,"h":85},
+		"sourceSize": {"w":225,"h":85}
+	},
+	"bayangan_kaki_kanan.png": {
+		"frame": {"x":938, "y":1157, "w":166, "h":101},
+		"spriteSourceSize": {"x":3,"y":5,"w":171,"h":110},
+		"sourceSize": {"w":171,"h":110}
+	},
+	"bayangan_kaki_kiri.png": {
+		"frame": {"x":938, "y":1157, "w":166, "h":101},
+		"spriteSourceSize": {"x":3,"y":5,"w":171,"h":110},
+		"sourceSize": {"w":171,"h":110}
+	},
+	"bayangan_kepala.png": {
+		"frame": {"x":0, "y":1151, "w":284, "h":67},
+		"spriteSourceSize": {"x":4,"y":4,"w":291,"h":74},
+		"sourceSize": {"w":291,"h":74}
+	},
+	"bayangan_pita.png": {
+		"frame": {"x":921, "y":0, "w":172, "h":167},
+		"spriteSourceSize": {"x":3,"y":8,"w":177,"h":182},
+		"sourceSize": {"w":177,"h":182}
+	},
+	"bayangan_tangan_kanan.png": {
+		"frame": {"x":570, "y":1198, "w":193, "h":68},
+		"spriteSourceSize": {"x":3,"y":3,"w":198,"h":74},
+		"sourceSize": {"w":198,"h":74}
+	},
+	"bayangan_tangan_kiri.png": {
+		"frame": {"x":570, "y":1130, "w":193, "h":67},
+		"spriteSourceSize": {"x":3,"y":4,"w":198,"h":74},
+		"sourceSize": {"w":198,"h":74}
+	},
+	"garis_badan.png": {
+		"frame": {"x":426, "y":290, "w":260, "h":281},
+		"spriteSourceSize": {"x":0,"y":0,"w":260,"h":281},
+		"sourceSize": {"w":260,"h":281}
+	},
+	"garis_kaki_kanan.png": {
+		"frame": {"x":918, "y":828, "w":173, "h":165},
+		"spriteSourceSize": {"x":0,"y":0,"w":173,"h":165},
+		"sourceSize": {"w":173,"h":165}
+	},
+	"garis_kaki_kiri.png": {
+		"frame": {"x":764, "y":1083, "w":173, "h":165},
+		"spriteSourceSize": {"x":0,"y":0,"w":173,"h":165},
+		"sourceSize": {"w":173,"h":165}
+	},
+	"garis_kepala.png": {
+		"frame": {"x":0, "y":0, "w":428, "h":289},
+		"spriteSourceSize": {"x":0,"y":0,"w":428,"h":289},
+		"sourceSize": {"w":428,"h":289}
+	},
+	"garis_pita.png": {
+		"frame": {"x":684, "y":572, "w":236, "h":255},
+		"spriteSourceSize": {"x":0,"y":0,"w":236,"h":255},
+		"sourceSize": {"w":236,"h":255}
+	},
+	"garis_tangan_kanan.png": {
+		"frame": {"x":1092, "y":331, "w":113, "h":160},
+		"spriteSourceSize": {"x":0,"y":0,"w":113,"h":160},
+		"sourceSize": {"w":113,"h":160}
+	},
+	"garis_tangan_kiri.png": {
+		"frame": {"x":1092, "y":492, "w":113, "h":163},
+		"spriteSourceSize": {"x":0,"y":0,"w":113,"h":163},
+		"sourceSize": {"w":113,"h":163}
+	},
+	"kaki_kanan1.png": {
+		"frame": {"x":921, "y":331, "w":170, "h":162},
+		"spriteSourceSize": {"x":0,"y":0,"w":170,"h":162},
+		"sourceSize": {"w":170,"h":162}
+	},
+	"kaki_kanan2.png": {
+		"frame": {"x":921, "y":168, "w":170, "h":162},
+		"spriteSourceSize": {"x":0,"y":0,"w":170,"h":162},
+		"sourceSize": {"w":170,"h":162}
+	},
+	"kaki_kanan3.png": {
+		"frame": {"x":921, "y":494, "w":170, "h":162},
+		"spriteSourceSize": {"x":0,"y":0,"w":170,"h":162},
+		"sourceSize": {"w":170,"h":162}
+	},
+	"kaki_kiri1.png": {
+		"frame": {"x":1092, "y":168, "w":170, "h":162},
+		"spriteSourceSize": {"x":0,"y":0,"w":170,"h":162},
+		"sourceSize": {"w":170,"h":162}
+	},
+	"kaki_kiri2.png": {
+		"frame": {"x":938, "y":994, "w":170, "h":162},
+		"spriteSourceSize": {"x":0,"y":0,"w":170,"h":162},
+		"sourceSize": {"w":170,"h":162}
+	},
+	"kaki_kiri3.png": {
+		"frame": {"x":921, "y":657, "w":170, "h":162},
+		"spriteSourceSize": {"x":0,"y":0,"w":170,"h":162},
+		"sourceSize": {"w":170,"h":162}
+	},
+	"kepala1.png": {
+		"frame": {"x":0, "y":290, "w":425, "h":286},
+		"spriteSourceSize": {"x":0,"y":0,"w":425,"h":286},
+		"sourceSize": {"w":425,"h":286}
+	},
+	"kepala2.png": {
+		"frame": {"x":0, "y":864, "w":425, "h":286},
+		"spriteSourceSize": {"x":0,"y":0,"w":425,"h":286},
+		"sourceSize": {"w":425,"h":286}
+	},
+	"kepala3.png": {
+		"frame": {"x":0, "y":577, "w":425, "h":286},
+		"spriteSourceSize": {"x":0,"y":0,"w":425,"h":286},
+		"sourceSize": {"w":425,"h":286}
+	},
+	"pita1.png": {
+		"frame": {"x":687, "y":0, "w":233, "h":254},
+		"spriteSourceSize": {"x":0,"y":0,"w":233,"h":254},
+		"sourceSize": {"w":233,"h":254}
+	},
+	"pita2.png": {
+		"frame": {"x":687, "y":255, "w":233, "h":254},
+		"spriteSourceSize": {"x":0,"y":0,"w":233,"h":254},
+		"sourceSize": {"w":233,"h":254}
+	},
+	"pita3.png": {
+		"frame": {"x":684, "y":828, "w":233, "h":254},
+		"spriteSourceSize": {"x":0,"y":0,"w":233,"h":254},
+		"sourceSize": {"w":233,"h":254}
+	},
+	"tangan_kanan1.png": {
+		"frame": {"x":1092, "y":656, "w":111, "h":157},
+		"spriteSourceSize": {"x":0,"y":0,"w":111,"h":157},
+		"sourceSize": {"w":111,"h":157}
+	},
+	"tangan_kanan2.png": {
+		"frame": {"x":1092, "y":814, "w":111, "h":157},
+		"spriteSourceSize": {"x":0,"y":0,"w":111,"h":157},
+		"sourceSize": {"w":111,"h":157}
+	},
+	"tangan_kanan3.png": {
+		"frame": {"x":1204, "y":656, "w":111, "h":157},
+		"spriteSourceSize": {"x":0,"y":0,"w":111,"h":157},
+		"sourceSize": {"w":111,"h":157}
+	},
+	"tangan_kiri1.png": {
+		"frame": {"x":1109, "y":972, "w":111, "h":160},
+		"spriteSourceSize": {"x":0,"y":0,"w":111,"h":160},
+		"sourceSize": {"w":111,"h":160}
+	},
+	"tangan_kiri2.png": {
+		"frame": {"x":1109, "y":1133, "w":111, "h":160},
+		"spriteSourceSize": {"x":0,"y":0,"w":111,"h":160},
+		"sourceSize": {"w":111,"h":160}
+	},
+	"tangan_kiri3.png": {
+		"frame": {"x":1094, "y":0, "w":111, "h":160},
+		"spriteSourceSize": {"x":0,"y":0,"w":111,"h":160},
+		"sourceSize": {"w":111,"h":160}
+	}
+
+},
+"meta": {
+	"image": "game2.png",
+	"size": {"w": 1316, "h": 1298},
+	"scale": "1"
+}
+}

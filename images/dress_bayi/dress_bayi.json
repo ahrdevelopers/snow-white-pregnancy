@@ -1,0 +1,100 @@
+{
+"frames": {
+	"badan.png": {
+		"frame": {"x":629, "y":100, "w":276, "h":307},
+		"spriteSourceSize": {"x":182,"y":371,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"baju1.png": {
+		"frame": {"x":906, "y":100, "w":193, "h":138},
+		"spriteSourceSize": {"x":223,"y":391,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"baju2.png": {
+		"frame": {"x":874, "y":873, "w":195, "h":165},
+		"spriteSourceSize": {"x":224,"y":382,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"baju3.png": {
+		"frame": {"x":640, "y":873, "w":233, "h":140},
+		"spriteSourceSize": {"x":205,"y":386,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"lengan.png": {
+		"frame": {"x":640, "y":1014, "w":231, "h":97},
+		"spriteSourceSize": {"x":203,"y":387,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"lengan2.png": {
+		"frame": {"x":625, "y":1112, "w":213, "h":42},
+		"spriteSourceSize": {"x":215,"y":385,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"rambut1.png": {
+		"frame": {"x":0, "y":460, "w":551, "h":410},
+		"spriteSourceSize": {"x":0,"y":6,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"rambut2.png": {
+		"frame": {"x":552, "y":460, "w":514, "h":412},
+		"spriteSourceSize": {"x":64,"y":7,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"rambut3.png": {
+		"frame": {"x":0, "y":0, "w":628, "h":459},
+		"spriteSourceSize": {"x":11,"y":0,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"rambut4.png": {
+		"frame": {"x":906, "y":239, "w":79, "h":120},
+		"spriteSourceSize": {"x":289,"y":49,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"rok1.png": {
+		"frame": {"x":320, "y":1073, "w":304, "h":95},
+		"spriteSourceSize": {"x":170,"y":491,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"rok2.png": {
+		"frame": {"x":335, "y":873, "w":304, "h":101},
+		"spriteSourceSize": {"x":170,"y":491,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"rok3.png": {
+		"frame": {"x":629, "y":0, "w":304, "h":99},
+		"spriteSourceSize": {"x":170,"y":491,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"rok4.png": {
+		"frame": {"x":872, "y":1039, "w":195, "h":101},
+		"spriteSourceSize": {"x":224,"y":480,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"rok_blkg1.png": {
+		"frame": {"x":320, "y":1012, "w":319, "h":60},
+		"spriteSourceSize": {"x":163,"y":545,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"rok_blkg2.png": {
+		"frame": {"x":0, "y":1012, "w":319, "h":60},
+		"spriteSourceSize": {"x":163,"y":545,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"rok_blkg3.png": {
+		"frame": {"x":0, "y":1073, "w":319, "h":63},
+		"spriteSourceSize": {"x":163,"y":545,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	},
+	"tangan.png": {
+		"frame": {"x":0, "y":873, "w":334, "h":138},
+		"spriteSourceSize": {"x":150,"y":388,"w":639,"h":678},
+		"sourceSize": {"w":639,"h":678}
+	}
+
+},
+"meta": {
+	"image": "dress_bayi.png",
+	"size": {"w": 1100, "h": 1169},
+	"scale": "1"
+}
+}

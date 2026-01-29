@@ -1,0 +1,80 @@
+{
+"frames": {
+	"hint_game1.png": {
+		"frame": {"x":0, "y":1136, "w":469, "h":120},
+		"spriteSourceSize": {"x":0,"y":0,"w":469,"h":120},
+		"sourceSize": {"w":469,"h":120}
+	},
+	"hint_game2.png": {
+		"frame": {"x":470, "y":894, "w":469, "h":120},
+		"spriteSourceSize": {"x":0,"y":0,"w":469,"h":120},
+		"sourceSize": {"w":469,"h":120}
+	},
+	"hint_game3.png": {
+		"frame": {"x":0, "y":1015, "w":469, "h":120},
+		"spriteSourceSize": {"x":0,"y":0,"w":469,"h":120},
+		"sourceSize": {"w":469,"h":120}
+	},
+	"hint_game4.png": {
+		"frame": {"x":0, "y":894, "w":469, "h":120},
+		"spriteSourceSize": {"x":0,"y":0,"w":469,"h":120},
+		"sourceSize": {"w":469,"h":120}
+	},
+	"lemari.png": {
+		"frame": {"x":0, "y":0, "w":805, "h":893},
+		"spriteSourceSize": {"x":0,"y":0,"w":805,"h":893},
+		"sourceSize": {"w":805,"h":893}
+	},
+	"minigame11.png": {
+		"frame": {"x":806, "y":408, "w":345, "h":385},
+		"spriteSourceSize": {"x":1,"y":2,"w":352,"h":392},
+		"sourceSize": {"w":352,"h":392}
+	},
+	"minigame12.png": {
+		"frame": {"x":806, "y":0, "w":363, "h":407},
+		"spriteSourceSize": {"x":5,"y":3,"w":376,"h":416},
+		"sourceSize": {"w":376,"h":416}
+	},
+	"minigame21.png": {
+		"frame": {"x":940, "y":794, "w":286, "h":150},
+		"spriteSourceSize": {"x":2,"y":2,"w":292,"h":158},
+		"sourceSize": {"w":292,"h":158}
+	},
+	"minigame22.png": {
+		"frame": {"x":470, "y":1015, "w":307, "h":172},
+		"spriteSourceSize": {"x":3,"y":3,"w":316,"h":182},
+		"sourceSize": {"w":316,"h":182}
+	},
+	"minigame31.png": {
+		"frame": {"x":1029, "y":1163, "w":253, "h":92},
+		"spriteSourceSize": {"x":2,"y":2,"w":260,"h":98},
+		"sourceSize": {"w":260,"h":98}
+	},
+	"minigame32.png": {
+		"frame": {"x":754, "y":1188, "w":274, "h":114},
+		"spriteSourceSize": {"x":3,"y":3,"w":284,"h":122},
+		"sourceSize": {"w":284,"h":122}
+	},
+	"minigame41.png": {
+		"frame": {"x":470, "y":1188, "w":283, "h":124},
+		"spriteSourceSize": {"x":2,"y":2,"w":290,"h":130},
+		"sourceSize": {"w":290,"h":130}
+	},
+	"minigame42.png": {
+		"frame": {"x":778, "y":1015, "w":302, "h":147},
+		"spriteSourceSize": {"x":4,"y":2,"w":314,"h":154},
+		"sourceSize": {"w":314,"h":154}
+	},
+	"tangan.png": {
+		"frame": {"x":806, "y":794, "w":110, "h":81},
+		"spriteSourceSize": {"x":0,"y":0,"w":110,"h":81},
+		"sourceSize": {"w":110,"h":81}
+	}
+
+},
+"meta": {
+	"image": "choose.png",
+	"size": {"w": 1283, "h": 1313},
+	"scale": "1"
+}
+}

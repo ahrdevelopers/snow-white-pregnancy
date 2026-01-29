@@ -1,0 +1,105 @@
+{
+"frames": {
+	"barang1.png": {
+		"frame": {"x":586, "y":508, "w":200, "h":129},
+		"spriteSourceSize": {"x":2,"y":2,"w":207,"h":137},
+		"sourceSize": {"w":207,"h":137}
+	},
+	"barang2.png": {
+		"frame": {"x":833, "y":0, "w":153, "h":158},
+		"spriteSourceSize": {"x":1,"y":1,"w":158,"h":163},
+		"sourceSize": {"w":158,"h":163}
+	},
+	"barang3.png": {
+		"frame": {"x":741, "y":638, "w":197, "h":154},
+		"spriteSourceSize": {"x":2,"y":2,"w":205,"h":161},
+		"sourceSize": {"w":205,"h":161}
+	},
+	"barang4.png": {
+		"frame": {"x":741, "y":793, "w":162, "h":177},
+		"spriteSourceSize": {"x":2,"y":2,"w":169,"h":183},
+		"sourceSize": {"w":169,"h":183}
+	},
+	"centang.png": {
+		"frame": {"x":833, "y":294, "w":121, "h":74},
+		"spriteSourceSize": {"x":0,"y":0,"w":121,"h":74},
+		"sourceSize": {"w":121,"h":74}
+	},
+	"hover1.png": {
+		"frame": {"x":293, "y":146, "w":292, "h":300},
+		"spriteSourceSize": {"x":3,"y":2,"w":302,"h":308},
+		"sourceSize": {"w":302,"h":308}
+	},
+	"hover2.png": {
+		"frame": {"x":293, "y":447, "w":292, "h":300},
+		"spriteSourceSize": {"x":3,"y":2,"w":302,"h":308},
+		"sourceSize": {"w":302,"h":308}
+	},
+	"hover3.png": {
+		"frame": {"x":0, "y":447, "w":292, "h":300},
+		"spriteSourceSize": {"x":3,"y":2,"w":302,"h":308},
+		"sourceSize": {"w":302,"h":308}
+	},
+	"hover4.png": {
+		"frame": {"x":0, "y":146, "w":292, "h":300},
+		"spriteSourceSize": {"x":3,"y":2,"w":302,"h":308},
+		"sourceSize": {"w":302,"h":308}
+	},
+	"lock1.png": {
+		"frame": {"x":586, "y":254, "w":246, "h":253},
+		"spriteSourceSize": {"x":2,"y":2,"w":258,"h":263},
+		"sourceSize": {"w":258,"h":263}
+	},
+	"lock2.png": {
+		"frame": {"x":494, "y":748, "w":246, "h":253},
+		"spriteSourceSize": {"x":0,"y":0,"w":248,"h":256},
+		"sourceSize": {"w":248,"h":256}
+	},
+	"lock3.png": {
+		"frame": {"x":247, "y":748, "w":246, "h":253},
+		"spriteSourceSize": {"x":0,"y":0,"w":248,"h":256},
+		"sourceSize": {"w":248,"h":256}
+	},
+	"lock4.png": {
+		"frame": {"x":586, "y":0, "w":246, "h":253},
+		"spriteSourceSize": {"x":0,"y":0,"w":248,"h":256},
+		"sourceSize": {"w":248,"h":256}
+	},
+	"pink_panel.png": {
+		"frame": {"x":0, "y":748, "w":246, "h":253},
+		"spriteSourceSize": {"x":2,"y":2,"w":254,"h":260},
+		"sourceSize": {"w":254,"h":260}
+	},
+	"stage1.png": {
+		"frame": {"x":833, "y":225, "w":138, "h":68},
+		"spriteSourceSize": {"x":0,"y":0,"w":138,"h":68},
+		"sourceSize": {"w":138,"h":68}
+	},
+	"stage2.png": {
+		"frame": {"x":787, "y":508, "w":144, "h":67},
+		"spriteSourceSize": {"x":0,"y":0,"w":144,"h":67},
+		"sourceSize": {"w":144,"h":67}
+	},
+	"stage3.png": {
+		"frame": {"x":586, "y":638, "w":149, "h":68},
+		"spriteSourceSize": {"x":0,"y":0,"w":149,"h":68},
+		"sourceSize": {"w":149,"h":68}
+	},
+	"stage4.png": {
+		"frame": {"x":833, "y":159, "w":140, "h":65},
+		"spriteSourceSize": {"x":0,"y":0,"w":140,"h":65},
+		"sourceSize": {"w":140,"h":65}
+	},
+	"tasklist.png": {
+		"frame": {"x":0, "y":0, "w":517, "h":145},
+		"spriteSourceSize": {"x":0,"y":0,"w":517,"h":145},
+		"sourceSize": {"w":517,"h":145}
+	}
+
+},
+"meta": {
+	"image": "tasklist.png",
+	"size": {"w": 987, "h": 1002},
+	"scale": "1"
+}
+}

@@ -1,0 +1,165 @@
+{
+"frames": {
+	"badan.png": {
+		"frame": {"x":1329, "y":1295, "w":266, "h":362},
+		"spriteSourceSize": {"x":96,"y":255,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"baju1.png": {
+		"frame": {"x":444, "y":607, "w":440, "h":621},
+		"spriteSourceSize": {"x":6,"y":351,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"baju2.png": {
+		"frame": {"x":885, "y":0, "w":432, "h":625},
+		"spriteSourceSize": {"x":7,"y":353,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"baju3.png": {
+		"frame": {"x":0, "y":0, "w":454, "h":606},
+		"spriteSourceSize": {"x":5,"y":358,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"baju4.png": {
+		"frame": {"x":0, "y":607, "w":443, "h":621},
+		"spriteSourceSize": {"x":1,"y":352,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"blush1.png": {
+		"frame": {"x":1318, "y":479, "w":160, "h":90},
+		"spriteSourceSize": {"x":129,"y":219,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"blush2.png": {
+		"frame": {"x":161, "y":1595, "w":160, "h":89},
+		"spriteSourceSize": {"x":129,"y":219,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"blush3.png": {
+		"frame": {"x":0, "y":1595, "w":160, "h":89},
+		"spriteSourceSize": {"x":129,"y":219,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"blush4.png": {
+		"frame": {"x":1337, "y":1118, "w":160, "h":90},
+		"spriteSourceSize": {"x":129,"y":219,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"kepala.png": {
+		"frame": {"x":1337, "y":886, "w":217, "h":231},
+		"spriteSourceSize": {"x":107,"y":104,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"lengan_baju1.png": {
+		"frame": {"x":1555, "y":932, "w":144, "h":164},
+		"spriteSourceSize": {"x":348,"y":411,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"lengan_baju2.png": {
+		"frame": {"x":1498, "y":1118, "w":148, "h":130},
+		"spriteSourceSize": {"x":267,"y":435,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"lipstick1.png": {
+		"frame": {"x":60, "y":1685, "w":59, "h":22},
+		"spriteSourceSize": {"x":170,"y":285,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"lipstick2.png": {
+		"frame": {"x":120, "y":1685, "w":59, "h":22},
+		"spriteSourceSize": {"x":170,"y":285,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"lipstick3.png": {
+		"frame": {"x":0, "y":1685, "w":59, "h":22},
+		"spriteSourceSize": {"x":170,"y":285,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"lipstick4.png": {
+		"frame": {"x":180, "y":1685, "w":59, "h":22},
+		"spriteSourceSize": {"x":170,"y":285,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"rambut_blkg1.png": {
+		"frame": {"x":885, "y":626, "w":319, "h":382},
+		"spriteSourceSize": {"x":111,"y":1,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"rambut_blkg2.png": {
+		"frame": {"x":0, "y":1229, "w":362, "h":365},
+		"spriteSourceSize": {"x":52,"y":131,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"rambut_blkg3.png": {
+		"frame": {"x":726, "y":1229, "w":326, "h":457},
+		"spriteSourceSize": {"x":26,"y":89,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"rambut_blkg4.png": {
+		"frame": {"x":455, "y":0, "w":357, "h":289},
+		"spriteSourceSize": {"x":58,"y":41,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"rambut_dpn1.png": {
+		"frame": {"x":1053, "y":1009, "w":283, "h":285},
+		"spriteSourceSize": {"x":74,"y":55,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"rambut_dpn2.png": {
+		"frame": {"x":363, "y":1229, "w":362, "h":423},
+		"spriteSourceSize": {"x":87,"y":43,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"rambut_dpn3.png": {
+		"frame": {"x":1318, "y":0, "w":271, "h":478},
+		"spriteSourceSize": {"x":97,"y":38,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"rambut_dpn4.png": {
+		"frame": {"x":1205, "y":626, "w":275, "h":259},
+		"spriteSourceSize": {"x":67,"y":59,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"shadow1.png": {
+		"frame": {"x":454, "y":1653, "w":131, "h":47},
+		"spriteSourceSize": {"x":130,"y":197,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"shadow2.png": {
+		"frame": {"x":322, "y":1653, "w":131, "h":47},
+		"spriteSourceSize": {"x":130,"y":197,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"shadow3.png": {
+		"frame": {"x":586, "y":1653, "w":131, "h":47},
+		"spriteSourceSize": {"x":130,"y":197,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"tangan_kanan1.png": {
+		"frame": {"x":1555, "y":479, "w":161, "h":452},
+		"spriteSourceSize": {"x":17,"y":369,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"tangan_kanan2.png": {
+		"frame": {"x":885, "y":1009, "w":166, "h":216},
+		"spriteSourceSize": {"x":12,"y":367,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"tangan_kiri1.png": {
+		"frame": {"x":1053, "y":1295, "w":275, "h":346},
+		"spriteSourceSize": {"x":242,"y":375,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	},
+	"tangan_kiri2.png": {
+		"frame": {"x":455, "y":290, "w":285, "h":301},
+		"spriteSourceSize": {"x":94,"y":373,"w":518,"h":979},
+		"sourceSize": {"w":518,"h":979}
+	}
+
+},
+"meta": {
+	"image": "dress_cewek.png",
+	"size": {"w": 1717, "h": 1708},
+	"scale": "1"
+}
+}
